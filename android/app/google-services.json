@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817830879287",
+    "project_id": "neverdone-73d1b",
+    "storage_bucket": "neverdone-73d1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817830879287:android:93f02a7cf3ba65702edfb2",
+        "android_client_info": {
+          "package_name": "io.digitable.app.neverdone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeSXVG6lijy2YQSE2JLLbqYUjsZkBskQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
